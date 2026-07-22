@@ -30,7 +30,7 @@ const atifImran = {
   launchedProjects: [
     "DevSecOps Pipeline & Kubernetes Deployment",
     "AI-Based Urdu & Punjabi Learning App",
-    "2D F1 Racing Game",
+    "AI Stock Prediction",
   ],
   certifications: [], // none listed yet
   status: "8th Semester, BS Computer Science @ University of Management & Technology, Lahore (2022 - 2026)",
@@ -81,21 +81,21 @@ Bilingual mobile learning app with AI-powered grammar correction and interactive
 
 ---
 
-### 🏎️ 2D F1 Racing Game
+### 📈 AI Stock Prediction
 
-A 2D racing game focused on gameplay mechanics, lap tracking, collision detection, and race logic.
+An AI-driven stock prediction project focused on forecasting trends using machine learning and data analysis.
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=helloatif&repo=2D-F1-Racing-Game&theme=dracula&border_color=8b5cf6&title_color=8b5cf6" alt="2D F1 Racing Game"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=helloatif&repo=Ai-stock-prediction&theme=dracula&border_color=8b5cf6&title_color=8b5cf6" alt="AI Stock Prediction"/>
 </div>
 
 | Layer | Technology |
 |---|---|
-| Core Logic | Object-Oriented Design |
-| Gameplay | Lap tracking, collision detection |
-| Focus | Performance optimization |
+| Core Logic | Machine Learning |
+| Data Handling | Python, Pandas, NumPy |
+| Focus | Forecasting and analysis |
 
-🔗 [Code](https://github.com/helloatif/2D-F1-Racing-Game)
+🔗 [Code](https://github.com/helloatif/Ai-stock-prediction)
 
 <br/>
 
