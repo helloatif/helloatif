@@ -1,161 +1,54 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:34d399&height=220&section=header&text=M.Atif%20Imran&fontSize=48&animation=twinkling&fontAlignY=35&desc=Developer&descAlignY=55&descSize=20&fontColor=ffffff" width="100%"/>
-
-<a href="https://github.com/helloatif">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+scalable+apps+with+Docker+%26+Kubernetes;Flutter+%2B+AI+Integration+Enthusiast;DevSecOps+%7C+CI%2FCD+%7C+Cloud;Currently+Open+to+Work+Opportunities" alt="Typing SVG" />
-</a>
-
-<img src="https://img.shields.io/badge/Open%20to%20Work-34D399?style=for-the-badge&logo=greenhouse&logoColor=111111" alt="Open to Work"/>
-
-<img src="https://komarev.com/ghpvc/?username=helloatif&color=8b5cf6&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/helloatif?style=for-the-badge&color=8b5cf6&labelColor=111111" alt="Followers"/>
-
+  <a href="https://atif-imran-portfolio.vercel.app">
+    <img src="./assets/atif-hero.svg" width="100%" alt="M. Atif Imran — Software Engineer, Backend, Cloud &amp; AI/NLP">
+  </a>
 </div>
 
-<br/>
+## M. Atif Imran
 
-## 🧑‍💻 Who I Am
+Software engineer building scalable backend systems, REST APIs, and cloud deployments.<br>
+I also develop AI/NLP applications, including multilingual learning experiences.
 
-```typescript
-const atifImran = {
-  title: "Aspiring Software Engineer | Aspirant Devops | Flutter Developer",
-  stack: {
-    languages: ["Python", "C++", "JavaScript", "Dart" , "React" ],
-    mobile: ["Flutter"],
-    backendInfra: ["Node.js", "Docker", "Kubernetes (Minikube)", "REST APIs"],
-    cloudDevOps: ["GitHub Actions (CI/CD)", "Linux (Ubuntu/WSL)", "Firebase"],
-    devTools: ["Git", "GitHub", "VS Code"],
-  },
-  launchedProjects: [
-    "DevSecOps Pipeline & Kubernetes Deployment",
-    "AI-Based Urdu & Punjabi Learning App",
-    "AI Stock Prediction",
-  ],
-  certifications: [], // none listed yet
-  status: "8th Semester, BS Computer Science @ University of Management & Technology, Lahore (2022 - 2026)",
-  openTo: ["Full-time roles", "Backend / DevOps opportunities", "Collaborations"],
-} as const;
-```
+## Highlights &amp; Recognition
 
-<br/>
+- **PINTECH Expo, Lahore:** Final Year Project, *LanginSnap*, selected and exhibited among the top projects.
+- **4th AIEF International AI Championship, FAST-NUCES Lahore:** Shortlisted among the top 32 projects from approximately 400 submissions.
+- **Education:** BS Computer Science, University of Management and Technology (UMT), Lahore · 2022–2026 · CGPA 3.21.
+- **Co-Founder, DACTEAM:** Software engineering, cloud infrastructure, and digital growth studio.
 
-## 🚀 Featured Projects
+## Featured Engineering Projects
 
-### 🔧 DevSecOps Pipeline & Kubernetes Deployment
-
-Containerized Node.js application deployed with Docker & Kubernetes (Minikube), with a full CI/CD pipeline via GitHub Actions.
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=helloatif&repo=devsecops-workshop&theme=dracula&border_color=8b5cf6&title_color=8b5cf6" alt="DevSecOps Pipeline"/>
-</div>
-
-| Layer | Technology |
+| Project | Problem &amp; architecture |
 |---|---|
-| Application | Node.js |
-| Containerization | Docker |
-| Orchestration | Kubernetes (Minikube) |
-| CI/CD | GitHub Actions |
-| Config Management | YAML (Infrastructure as Code) |
+| **[TeamFlow — Backend Project Management System](https://github.com/helloatif/Teamflow)**<br>Node.js · Express.js · TypeScript · PostgreSQL · Prisma · JWT · Redis · Docker | A layered project-management backend with `OWNER`, `ADMIN`, and `MEMBER` role-based access control. Includes Redis caching and automated integration tests. |
+| **[LanginSnap — AI Urdu &amp; Punjabi Learning App (FYP)](https://github.com/langinsnap/langinsnap)**<br>Flutter · Dart · Riverpod · Firebase · Supabase · Hugging Face XLM-RoBERTa | Multilingual learning app with grammar correction and fallback handling, speech-to-text/text-to-speech voice features, and gamified XP and streaks. |
+| **[Interactive 3D Portfolio &amp; AWS CI/CD](https://atif-imran-portfolio.vercel.app)**<br>React.js · Three.js · GSAP · Vite · Nginx · Docker · AWS EC2 · Terraform · GitHub Actions | Interactive 3D portfolio with an automated multi-stage Docker and Terraform deployment pipeline. [Source repository](https://github.com/helloatif/My-3D-Portfolio-Website). |
+| **[DevSecOps Pipeline &amp; Kubernetes Deployment](https://github.com/helloatif/devsecops-workshop)**<br>Node.js · Docker · Kubernetes · GitHub Actions · YAML | Automated CI/CD and containerization, with Kubernetes Deployment and Service orchestration. |
 
-🔗 [Code](https://github.com/helloatif/devsecops-workshop)
+## Core Tech Stack
 
----
-
-### 🗣️ AI-Based Urdu & Punjabi Learning App
-
-Bilingual mobile learning app with AI-powered grammar correction and interactive learning modules.
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=helloatif&repo=Ai-Learning-App-Urdu-and-Punjabi&theme=dracula&border_color=8b5cf6&title_color=8b5cf6" alt="AI Urdu Punjabi Learning App"/>
-</div>
-
-| Layer | Technology |
+| Area | Technologies |
 |---|---|
-| Mobile Framework | Flutter (Dart) |
-| Backend | Firebase |
-| ML Model | XLM-RoBERTa (grammar correction) |
-| Features | Quizzes, chapters, progress tracking |
+| **Languages &amp; Frontend** | Python · C++ · JavaScript · TypeScript · Dart · React · Flutter |
+| **Backend &amp; APIs** | Node.js · Express.js · REST APIs · JWT |
+| **Databases &amp; ORMs** | PostgreSQL · Prisma · Redis · Supabase · Firebase |
+| **Cloud &amp; DevOps** | AWS EC2 · Docker · Kubernetes · Terraform · GitHub Actions · Linux |
+| **AI/NLP &amp; Tools** | Hugging Face · XLM-RoBERTa · Git · GitHub · VS Code |
 
-🔗 [Code](https://github.com/helloatif/Ai-Learning-App-Urdu-and-Punjabi)
+## GitHub &amp; Connect
 
----
-
-### 📈 AI Stock Prediction
-
-An AI-driven stock prediction project focused on forecasting trends using machine learning and data analysis.
+See my [GitHub profile and contribution activity](https://github.com/helloatif).
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=helloatif&repo=Ai-stock-prediction&theme=dracula&border_color=8b5cf6&title_color=8b5cf6" alt="AI Stock Prediction"/>
+  <a href="https://github.com/helloatif"><img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&amp;logo=github&amp;logoColor=F8FAFC" alt="GitHub"></a>
+  <a href="https://atif-imran-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-090D16?style=for-the-badge&amp;logo=vercel&amp;logoColor=F8FAFC" alt="Portfolio"></a>
+  <a href="https://portfolio-startup-uovn.netlify.app"><img src="https://img.shields.io/badge/DACTEAM-090D16?style=for-the-badge&amp;logo=netlify&amp;logoColor=10B981" alt="DACTEAM"></a>
+  <a href="https://www.linkedin.com/in/atif-imran-531326286/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:atifimran5555@gmail.com"><img src="https://img.shields.io/badge/Email-090D16?style=for-the-badge&amp;logo=gmail&amp;logoColor=F8FAFC" alt="Email"></a>
 </div>
 
-| Layer | Technology |
-|---|---|
-| Core Logic | Machine Learning |
-| Data Handling | Python, Pandas, NumPy |
-| Focus | Forecasting and analysis |
-
-🔗 [Code](https://github.com/helloatif/Ai-stock-prediction)
-
-<br/>
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Skills](https://skillicons.dev/icons?i=python,cpp,js,dart)
-
-**Mobile**
-
-![Skills](https://skillicons.dev/icons?i=flutter)
-
-**Backend / Infra**
-
-![Skills](https://skillicons.dev/icons?i=nodejs,docker,kubernetes)
-
-**Cloud & DevOps**
-
-![Skills](https://skillicons.dev/icons?i=githubactions,linux,firebase)
-
-**Dev Tools**
-
-![Skills](https://skillicons.dev/icons?i=git,github,vscode)
-
-<br/>
-
-## 📊 GitHub Stats
+<br>
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=helloatif&show_icons=true&theme=dracula&border_color=8b5cf6&title_color=8b5cf6&icon_color=34d399&text_color=f5f3ff" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=helloatif&layout=compact&theme=dracula&border_color=8b5cf6&title_color=8b5cf6&text_color=f5f3ff" alt="Top Languages" height="165"/>
-
-<img src="https://streak-stats.demolab.com/?user=helloatif&theme=dracula&border=8b5cf6&fire=f59e0b&ring=34d399&currStreakLabel=8b5cf6" alt="GitHub Streak"/>
-
+  <img src="./assets/atif-footer.svg" width="100%" alt="Built with precision · Lahore, Pakistan">
 </div>
-
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=helloatif&no-frame=true&no-bg=true&theme=dracula&column=7" alt="GitHub Trophies"/>
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=helloatif&theme=react-dark&color=8b5cf6&line=34d399&point=f59e0b&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
-</div>
-
-<br/>
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/helloatif)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-34d399?style=for-the-badge&logo=linkedin&logoColor=111111)](https://www.linkedin.com/in/atif-imran-531326286)
-[![Email](https://img.shields.io/badge/Email-f59e0b?style=for-the-badge&logo=gmail&logoColor=111111)](mailto:atifimran5555@gmail.com)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:34d399&height=150&section=footer" width="100%"/>
