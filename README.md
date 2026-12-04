@@ -23,6 +23,6 @@
 
 ![Connect](./assets/connect.svg?v=2)
 
-[GitHub](https://github.com/helloatif) · [LinkedIn](https://www.linkedin.com/in/atif-imran-531326286/) · [Portfolio](https://atif-imran-portfolio.vercel.app) · [Email](mailto:atifimran5555@gmail.com)
+[GitHub](https://github.com/helloatif) · [LinkedIn](https://www.linkedin.com/in/atif-imran-531326286/) · [Portfolio](https://m-atif-imran.netlify.app/) · [Email](mailto:atifimran5555@gmail.com)
 
 </div>
